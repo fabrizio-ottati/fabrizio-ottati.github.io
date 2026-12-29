@@ -1,50 +1,70 @@
 baseURL = "https://fabrizio-ottati.github.io/"
-title = "Fabrizio Ottati"
-theme = "chicago7"
 locale = "en-US"
 defaultContentLanguage = "en"
+title = "Fabrizio Ottati"
+theme = "archie"
+copyright = "© Fabrizio Ottati"
 enableEmoji = true
 enableRobotsTXT = true
 pluralizelisttitles = false
-pagination.pagerSize = 10
+
+[pagination]
+  pagerSize = 10
 
 [params]
-  author = "Fabrizio Ottati"
-  subtitle = "AI/ML Processor Engineer interested in deep learning, computer architecture, and digital hardware."
-  logo = "/images/cat-icon.png"
+  mode = "auto" # light, dark, toggle, or auto
+  useCDN = false
+  subtitle = "Software/hardware engineer interested in computer architectures, compilers and programming languages."
+  description = "Software/hardware engineer interested in computer architectures, compilers and programming languages."
   favicon = "/favicon.ico"
-  keywords = ["Fabrizio Ottati", "computer architecture", "digital hardware", "deep learning"]
-  toc = true
+  katex = true
+  mainSections = ["blog"]
 
-[params.social]
-  github = "https://github.com/fabrizio-ottati"
-  linkedin = "https://www.linkedin.com/in/fabrizio-ottati-330704141/"
-  twitter = "https://twitter.com/OttatiFabrizio"
+[[params.social]]
+  name = "GitHub"
+  icon = "github"
+  url = "https://github.com/fabrizio-ottati"
 
-[menu]
-  [[menu.header]]
-    name = "Home"
-    url = "/"
-    weight = 10
+[[params.social]]
+  name = "LinkedIn"
+  icon = "linkedin"
+  url = "https://www.linkedin.com/in/fabrizio-ottati-330704141/"
 
-  [[menu.header]]
-    name = "Blog"
-    url = "/blog/"
-    weight = 20
+[[params.social]]
+  name = "Twitter"
+  icon = "twitter"
+  url = "https://twitter.com/OttatiFabrizio"
 
-  [[menu.header]]
-    name = "About"
-    url = "/about/"
-    weight = 30
+[[params.social]]
+  name = "Email"
+  icon = "mail"
+  url = "mailto:fabriziottati@gmail.com"
 
-  [[menu.header]]
-    name = "Email"
-    url = "mailto:fabriziottati@gmail.com"
-    weight = 40
+[[menu.main]]
+  name = "Home"
+  url = "/"
+  weight = 1
+
+[[menu.main]]
+  name = "Blog"
+  url = "/blog/"
+  weight = 2
+
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 3
+
+[[menu.main]]
+  name = "Tags"
+  url = "/tags/"
+  weight = 4
 
 [markup]
   [markup.highlight]
     style = "monokai"
+    codeFences = true
+    guessSyntax = true
 
   [markup.tableOfContents]
     startLevel = 1
